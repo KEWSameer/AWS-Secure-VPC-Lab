@@ -1,0 +1,15 @@
+# Credentials and secrets — never commit
+*_credentials.csv
+*.pem
+*.key
+.env
+.env.*
+credentials*
+*secret*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
